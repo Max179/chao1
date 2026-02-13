@@ -1,0 +1,7 @@
+{
+  "name": "TideMate",
+  "description": "TideMate v2.0 - Your intelligent decision support assistant for beachcombing and fishing. Features dual-mode logic and instant decision making.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
